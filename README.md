@@ -38,6 +38,8 @@ uv run --no-sync python -m flyarcaea play-android output/demo.json --dry-run
 
 ## Testify BYD 12 的实机结算
 
+[在 B 站观看 Testify BYD 12 的 PURE MEMORY 全程录像](https://www.bilibili.com/video/BV18vkszyEnX/)
+
 Testify BYD 12 的 QHD 第七局实机结算为 **PURE MEMORY，10,002,219 分，2,221 PURE、0 FAR、0 LOST，最大连击 2,221**。游戏渲染表面和原生录制均为 2560×1440，供现场控制器分析的独立画面为 1280×720。此前的 R9 在同一谱面取得 10,002,213 分的 PURE MEMORY。这是另一次从开局到结算的同谱复跑。两次演奏都使用 AFF 提供的物件位置和时间、冻结的神经读出及在该谱面上测得的标定；跨曲迁移需另测。
 
 | 实机回合 | 高位双蛇设置 | 得分 | PURE | FAR | LOST | 最大连击 |
