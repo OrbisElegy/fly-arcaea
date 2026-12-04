@@ -1,0 +1,31 @@
+{
+  "source_kind": "song_selection_screenshots",
+  "image_size_px": [1280, 894],
+  "difficulty_labels": {"PST": "PAST", "PRE": "PRESENT", "FTR": "FUTURE"},
+  "emulator_random_button": {
+    "image_size_px": [1280, 720],
+    "collapsed_groups_xy_px": [1226, 645],
+    "expanded_songs_xy_px": [1215, 642],
+    "evidence": "Operator located the visible question mark on the offline emulator. Tapping (1226, 645) selected Chelsea PRE 6. The expanded-menu point is the subsequently detected centre of the same glyph."
+  },
+  "observations": [
+    {
+      "stage": "before_random",
+      "image_sha256": "1bd97417dd9ac4347d1ca8e182be095eb302db48dc4b2647c4c8e4a0f9a75246",
+      "right_panel": "collapsed_groups",
+      "title": "Aegleseeker",
+      "selected_chart": null,
+      "visible_display_levels": {"PST": "5", "PRE": "9", "FTR": "11"},
+      "evidence": "Button reference. The title and three visible levels were read from the left panel. No expanded song row is visible."
+    },
+    {
+      "stage": "after_random",
+      "image_sha256": "1ec99a06908dcd8266910f16cfafd816c3fbd16723b6cbf95b11d1fb8ecc21da",
+      "right_panel": "expanded_songs",
+      "title": "Arcahv",
+      "selected_chart": {"difficulty_class": "PST", "display_level": "4"},
+      "visible_display_levels": {"PST": "4", "PRE": "7+", "FTR": "9+"},
+      "evidence": "The right-hand START row reads Arcahv. OCR read its isolated level digit as 4. The blue badge and left PAST 4 agree. The other displayed levels were checked visually."
+    }
+  ]
+}

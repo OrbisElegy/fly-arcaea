@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "chart_sha256": "54a0da93147bfeb522f8bb9713b9e085aaa0dc1e200a4a917638c263e7191c3c",
+  "motor_sha256": "c48794f685c95b6ed15a94bf81de21fd3869b5f827bb5df4022b568994fa637f",
+  "motor_lf_sha256": "e410095b6748e122c1f2a468034e2c894e206816f324cfef8da683291ee48e19",
+  "targets": [
+    {"arc_start_ms": 111909, "down_ms": 111905, "arctap_ms": 112021, "arc_x": -0.25, "arctap_x": 0.25, "source_screen_xy": [0.18359375, 0.4], "target_screen_x": 0.1078125},
+    {"arc_start_ms": 121347, "down_ms": 121342, "arctap_ms": 121459, "arc_x": 1.25, "arctap_x": 0.75, "source_screen_xy": [0.81640625, 0.4], "target_screen_x": 0.8875},
+    {"arc_start_ms": 159773, "down_ms": 159770, "arctap_ms": 159885, "arc_x": 1.5, "arctap_x": 0.88, "source_screen_xy": [0.78125, 0.3623333333333334], "target_screen_x": 0.8421875},
+    {"arc_start_ms": 160110, "down_ms": 160100, "arctap_ms": 160222, "arc_x": -0.5, "arctap_x": 0.13, "source_screen_xy": [0.21875, 0.3623333333333334], "target_screen_x": 0.15078125}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "chart_sha256": "54a0da93147bfeb522f8bb9713b9e085aaa0dc1e200a4a917638c263e7191c3c",
+  "expected_pairs": 4,
+  "start_x": 0.5,
+  "source_y": 0.3623333333333334,
+  "source_end_x": [0.21875, 0.78125],
+  "target_end_x": [0.14375, 0.85625],
+  "target_y": 0.4027777777777778,
+  "start_x_tolerance": 0.000001,
+  "position_tolerance": 0.008,
+  "min_duration_ms": 120,
+  "max_start_gap_ms": 12
+}
